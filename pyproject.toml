@@ -1,0 +1,7 @@
+[project]
+name = "safesql-ast-guard-lite"
+version = "1.0.0"
+description = "Lightweight read-only SQL whitelist guard & tenant-isolation injector for LLM NL2SQL pipelines."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Alex Lin", email = "hello@synccraftai.xyz" }]
